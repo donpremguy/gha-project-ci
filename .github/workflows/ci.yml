@@ -21,7 +21,7 @@ jobs:
             - name: Compile pixelpost app
               run: python3 -m compileall pixelpost
             - name: Run tests
-              run: python3 --junitxml=test-results.xml
+              run: pytest --junitxml=test-results.xml
             - name: Upload test result
               if: always()
               uses: actions/upload-artifact@v4
